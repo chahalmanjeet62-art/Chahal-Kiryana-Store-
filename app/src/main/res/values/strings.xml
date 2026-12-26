@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">Chahal Kiryana Store</string>
+    <string name="store_name">Chahal Kiryana Store</string>
+    <string name="store_name_hindi">चहल किरयाना स्टोर</string>
+    <string name="store_location_short">ग्राम देवरड़, जुलाना, जींद, हरियाणा</string>
+    <string name="store_location_en">Village Deorar, Julana, Jind, Haryana</string>
+    <string name="banner_badge">मुफ़्त होम डिलीवरी</string>
+    <string name="banner_title">ताज़ा राशन आपके घर तक</string>
+    <string name="banner_subtitle">कैश ऑन डिलीवरी • देवरड़ व आसपास</string>
+    <string name="search_placeholder">आटा, चावल, तेल, बिस्किट खोजें...</string>
+
+    <string name="nav_home">होम</string>
+    <string name="nav_categories">श्रेणियाँ</string>
+    <string name="nav_cart">कार्ट</string>
+    <string name="nav_orders">ऑर्डर</string>
+    <string name="nav_admin">दुकानदार</string>
+
+    <string name="all_categories">सभी श्रेणियाँ</string>
+    <string name="see_all">सभी देखें</string>
+    <string name="popular_items">लोकप्रिय सामान</string>
+    <string name="all_products">सभी सामान</string>
+    <string name="add_to_cart">जोड़ें</string>
+    <string name="add_to_cart_full">कार्ट में जोड़ें</string>
+    <string name="out_of_stock">स्टॉक समाप्त</string>
+    <string name="low_stock">कम स्टॉक</string>
+    <string name="in_stock">उपलब्ध</string>
+
+    <string name="cart_title">मेरा कार्ट</string>
+    <string name="cart_empty_title">आपका कार्ट खाली है</string>
+    <string name="cart_empty_subtitle">होम या श्रेणियों से राशन और रोज़मर्रा का सामान चुनें।</string>
+    <string name="start_shopping">खरीदारी शुरू करें</string>
+    <string name="bill_summary">बिल का विवरण</string>
+    <string name="items_total">सामान का कुल</string>
+    <string name="home_delivery">होम डिलीवरी</string>
+    <string name="free_label">मुफ़्त (₹0)</string>
+    <string name="total_payable">कुल देय राशि</string>
+    <string name="payment_method">भुगतान का तरीका</string>
+    <string name="cod_title">कैश ऑन डिलीवरी (COD)</string>
+    <string name="cod_subtitle">सामान मिलने पर नकद भुगतान करें</string>
+    <string name="delivery_details">डिलीवरी की जानकारी</string>
+    <string name="customer_name_label">ग्राहक का नाम</string>
+    <string name="customer_phone_label">मोबाइल नंबर</string>
+    <string name="customer_address_label">पूरा पता (गली / मोहल्ला)</string>
+    <string name="place_order">ऑर्डर करें</string>
+    <string name="view_cart">कार्ट देखें</string>
+
+    <string name="orders_title">मेरे ऑर्डर</string>
+    <string name="orders_empty_title">अभी कोई ऑर्डर नहीं है</string>
+    <string name="orders_empty_subtitle">जब आप कोई ऑर्डर करेंगे, तो उसकी पूरी जानकारी यहाँ दिखेगी।</string>
+    <string name="order_details_title">ऑर्डर विवरण</string>
+    <string name="order_confirmed_title">ऑर्डर सफलतापूर्वक हो गया!</string>
+    <string name="order_confirmed_subtitle">जल्द ही आपके घर पर मुफ़्त डिलीवरी की जाएगी।</string>
+
+    <string name="admin_title">दुकानदार पैनल</string>
+    <string name="admin_products_tab">सामान व स्टॉक</string>
+    <string name="admin_orders_tab">सभी ऑर्डर</string>
+    <string name="admin_add_product">नया सामान</string>
+    <string name="admin_edit_product">सामान बदलें</string>
+    <string name="admin_save">सेव करें</string>
+    <string name="admin_cancel">रद्द करें</string>
+    <string name="admin_delete">हटाएं</string>
+    <string name="admin_delete_confirm_title">सामान हटाएं?</string>
+    <string name="admin_delete_confirm_msg">क्या आप इस सामान को दुकान की लिस्ट से हटाना चाहते हैं?</string>
+
+    <string name="cd_back">वापस जाएं</string>
+    <string name="cd_banner">चहल किरयाना स्टोर बैनर</string>
+    <string name="cd_increase">मात्रा बढ़ाएं</string>
+    <string name="cd_decrease">मात्रा घटाएं</string>
+    <string name="cd_remove">हटाएं</string>
+    <string name="cd_clear_search">खोज साफ़ करें</string>
+</resources>

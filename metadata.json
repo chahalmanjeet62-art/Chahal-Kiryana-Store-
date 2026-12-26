@@ -1,0 +1,8 @@
+{
+  "name": "Chahal Kiryana Store",
+  "description": "Chahal Kiryana Store (Village Deorar, Julana, Jind, Haryana) - Hindi grocery shopping app with Cash on Delivery, free home delivery, cart billing, order details, and admin stock management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
